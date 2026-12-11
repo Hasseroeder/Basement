@@ -186,7 +186,7 @@
 			"digits": 3
 		},
 		"buffSlugs": [],
-		"description": "Deals [stat] of your :mag: MAG to ALL enemies and heals ALL allies by the damage dealt.",
+		"description": "Deals [stat] of your :mag: MAG to ALL opponents and heals ALL allies by the damage dealt.",
 		"normalPassiveAmount": 1
 	},
 	{
